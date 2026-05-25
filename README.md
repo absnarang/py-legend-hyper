@@ -12,6 +12,15 @@
 
 <b> -- Library is under active development -- </b>
 
+> ### 🚀 py-legend-hyper
+> A showcase fork of **[FINOS PyLegend](https://github.com/finos/pylegend)** built around one idea: making data flow *effortlessly* across the modern Python stack. Author queries in **LegendQL** or a **pandas**-style API, materialize them in-memory through **Apache Arrow**, and hand off between all three with zero friction.
+>
+> **Available now** — zero-copy-friendly Arrow output via `frame.to_arrow()`: nanosecond-precise and type-faithful ([details below](#serializing-results-to-apache-arrow)).
+>
+> **On the roadmap** (skunkworks) — an **[Ibis](https://ibis-project.org/)** backend, **Snowpark for Python** interop, and **text-to-PyLegend** (natural language → governed Legend queries).
+>
+> Built on, and with full credit to, **[FINOS PyLegend](https://github.com/finos/pylegend)** (Apache-2.0).
+
 PyLegend is part of [Legend](https://github.com/finos/legend) data management platform suite. It is a python client library which enables easy and streamlined integration of python clients with Legend ecosystem, providing interactive query building and push-down execution capabilities.
 
 ## Serializing results to Apache Arrow
