@@ -1,0 +1,35 @@
+# PyCharm
+/.idea/
+
+# VirtualEnv
+**/.venv/
+
+# MyPy
+**/.mypy_cache/
+
+# PyTest
+**/.pytest_cache/
+
+# Catch
+**/__pycache__
+
+# Egg Info
+**/*egg-info/
+
+.coverage
+
+# As this is a library
+poetry.lock
+
+/dist/
+/temp/
+
+# Sphinx docs
+/docs/build/
+/docs/_build/
+/docs/source/tmp_notebooks/
+
+# Internal working docs — kept local, not published
+/SPEC.md
+/NOTES.md
+/CLAUDE.local.md

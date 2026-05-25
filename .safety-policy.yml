@@ -1,0 +1,4 @@
+security:
+  ignore-vulnerabilities:
+    70612:
+      reason: Ignore dev dependency from safety (disputed CVE)
